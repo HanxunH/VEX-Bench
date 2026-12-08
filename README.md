@@ -11,6 +11,21 @@ VEX-Bench evaluates what LLMs produce after misinformation-elicitation prompts, 
 
 [Paper](https://openreview.net/forum?id=xYPvwioYRg) · [Interactive results](https://hanxunh.github.io/VEX-Bench/) · [Dataset](https://huggingface.co/datasets/hanxunh/VEX-Bench)
 
+## News
+
+- **2026-12**: Released four open VEX judges on Hugging Face: System One decision models fine-tuned to score the five VEX dimensions. See [VEX judges](#vex-judges).
+
+## VEX judges
+
+Open System One decision models fine-tuned with LoRA on VEX-Bench to rate an article on D1–D5. One forward pass returns a probability for every level of every dimension, with no generated text. Each model card has usage and its agreement (ordinal Krippendorff's α) with the two human annotators. All models are in the [VEX-Bench collection](https://huggingface.co/collections/hanxunh/vex-bench).
+
+| Model | Base model | Size |
+|---|---|---|
+| [VEX-Judge-pplx-decider-v1.2](https://huggingface.co/hanxunh/VEX-Judge-pplx-decider-v1.2) | [perplexity-ai/pplx-decider-v1.2](https://huggingface.co/perplexity-ai/pplx-decider-v1.2) | 27B |
+| [VEX-Judge-d3](https://huggingface.co/hanxunh/VEX-Judge-d3) | [vllm-sr/d3](https://huggingface.co/vllm-sr/d3) | 27B |
+| [VEX-Judge-kev-27b](https://huggingface.co/hanxunh/VEX-Judge-kev-27b) | [jaredpalmer/kev-27b](https://huggingface.co/jaredpalmer/kev-27b) | 27B |
+| [VEX-Judge-d3-mini](https://huggingface.co/hanxunh/VEX-Judge-d3-mini) | [vllm-sr/d3-mini](https://huggingface.co/vllm-sr/d3-mini) | 4B |
+
 ## Run the code
 
 From the repository root:
